@@ -1,0 +1,47 @@
+[
+ {
+  "id": "x0",
+  "dir": "received",
+  "who": "rahul@school.in",
+  "subject": "Fee receipt request",
+  "body": "Hello,\n\nPlease share last month's fee receipt when you can.\n\nRegards",
+  "status": "received",
+  "t": 1796044454227
+ },
+ {
+  "id": "x1",
+  "dir": "received",
+  "who": "vendor@hosting.com",
+  "subject": "Invoice #4471",
+  "body": "Hello,\n\nPlease share last month's fee receipt when you can.\n\nRegards",
+  "status": "received",
+  "t": 1795983254227
+ },
+ {
+  "id": "x2",
+  "dir": "sent",
+  "who": "aarav@mail.com",
+  "subject": "Welcome to Khatu Universal",
+  "body": "Hello,\n\nPlease share last month's fee receipt when you can.\n\nRegards",
+  "status": "sent",
+  "t": 1795947254227
+ },
+ {
+  "id": "x3",
+  "dir": "received",
+  "who": "priya@mail.com",
+  "subject": "Re: Student Portal login",
+  "body": "Hello,\n\nPlease share last month's fee receipt when you can.\n\nRegards",
+  "status": "received",
+  "t": 1795875254227
+ },
+ {
+  "id": "x4",
+  "dir": "sent",
+  "who": "rohit@mail.com",
+  "subject": "PDF Suite update notice",
+  "body": "Hello,\n\nPlease share last month's fee receipt when you can.\n\nRegards",
+  "status": "sent",
+  "t": 1795796054227
+ }
+]

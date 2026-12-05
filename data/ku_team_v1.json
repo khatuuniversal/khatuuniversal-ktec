@@ -1,0 +1,16 @@
+[
+ {
+  "id": "Himanshu",
+  "name": "Himanshu",
+  "pw": "3f78dbbed581832b8d08919f72e842d4df2027fe6afdb06f2fbf0d4a3bf45561",
+  "perms": {
+   "p:Home": true,
+   "p:Software": true,
+   "p:Mail Send": true
+  },
+  "on": true,
+  "emp": true,
+  "t": 1796471414374,
+  "mail": ""
+ }
+]

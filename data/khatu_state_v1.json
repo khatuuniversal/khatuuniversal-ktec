@@ -1,0 +1,395 @@
+{
+ "t": 1796491559907,
+ "d": {
+  "tools": [
+   {
+    "_id": "attend",
+    "name": "Attendance Desktop",
+    "slug": "attend",
+    "status": "disabled",
+    "version": "0.9.7",
+    "portalUrl": "https://example.com/attend",
+    "url": "https://example.com/app/attend",
+    "locked": true,
+    "disabledAt": 1796055254228
+   }
+  ],
+  "users": [
+   {
+    "_id": "u0",
+    "status": "active",
+    "phone": "9876510000",
+    "name": "Aarav Sharma",
+    "email": "aarav@mail.com",
+    "devices": [
+     {
+      "os": "Windows 11"
+     }
+    ],
+    "createdAt": 1796055254227
+   },
+   {
+    "_id": "u1",
+    "status": "active",
+    "phone": "9876510007",
+    "name": "Priya Verma",
+    "email": "priya@mail.com",
+    "devices": [
+     {
+      "os": "Windows 10"
+     }
+    ],
+    "createdAt": 1795968854227
+   },
+   {
+    "_id": "u2",
+    "status": "active",
+    "phone": "9876510014",
+    "name": "Rohit Jain",
+    "email": "rohit@mail.com",
+    "devices": [
+     {
+      "os": "Windows 7"
+     }
+    ],
+    "createdAt": 1795882454227
+   },
+   {
+    "_id": "u3",
+    "status": "inactive",
+    "phone": "9876510021",
+    "name": "Neha Gupta",
+    "email": "neha@mail.com",
+    "devices": [
+     {
+      "os": "Windows 11"
+     }
+    ],
+    "createdAt": 1795796054227
+   },
+   {
+    "_id": "u4",
+    "status": "active",
+    "phone": "9876510028",
+    "name": "Kunal Mehta",
+    "email": "kunal@mail.com",
+    "devices": [
+     {
+      "os": "Windows 10"
+     }
+    ],
+    "createdAt": 1795709654227
+   }
+  ],
+  "licenses": [
+   {
+    "_id": "l0",
+    "keyHint": "A1F3C9",
+    "plan": "pro",
+    "status": "active",
+    "user": {
+     "email": "user0@mail.com"
+    },
+    "expiresAt": 1803831254227
+   },
+   {
+    "_id": "l1",
+    "keyHint": "7B20DE",
+    "plan": "standard",
+    "status": "active",
+    "user": {
+     "email": "user1@mail.com"
+    },
+    "expiresAt": 1811607254227
+   },
+   {
+    "_id": "l2",
+    "keyHint": "C4E8A1",
+    "plan": "standard",
+    "status": "revoked",
+    "user": {
+     "email": "user2@mail.com"
+    },
+    "expiresAt": 1819383254227
+   },
+   {
+    "_id": "l3",
+    "keyHint": "9D5F02",
+    "plan": "pro",
+    "status": "active",
+    "user": {
+     "email": "user3@mail.com"
+    },
+    "expiresAt": 1827159254227
+   }
+  ],
+  "finance": [
+   {
+    "_id": "f1796315291495",
+    "date": 1796256000000,
+    "type": "income",
+    "amount": 650,
+    "note": "Student Portal fees"
+   },
+   {
+    "_id": "f0",
+    "type": "expense",
+    "amount": 160,
+    "note": "Student Portal fees",
+    "date": 1795910400000
+   },
+   {
+    "_id": "f1",
+    "type": "income",
+    "amount": 48000,
+    "note": "Billing Pro renewals",
+    "date": 1795796054227
+   },
+   {
+    "_id": "f2",
+    "type": "expense",
+    "amount": 85000,
+    "note": "Salaries",
+    "date": 1795709654227
+   },
+   {
+    "_id": "f3",
+    "type": "income",
+    "amount": 21500,
+    "note": "Play Store revenue",
+    "date": 1795536854227
+   },
+   {
+    "_id": "f4",
+    "type": "expense",
+    "amount": 12000,
+    "note": "Marketing",
+    "date": 1795277654227
+   },
+   {
+    "_id": "f5",
+    "type": "expense",
+    "amount": 9800,
+    "note": "Server hosting",
+    "date": 1795018454227
+   },
+   {
+    "_id": "f6",
+    "type": "income",
+    "amount": 97000,
+    "note": "Student Portal fees",
+    "date": 1793031254227
+   }
+  ],
+  "tickets": [
+   {
+    "_id": "s0",
+    "subject": "Cannot open Billing Pro",
+    "from": "Aarav Sharma",
+    "priority": "high",
+    "status": "open"
+   },
+   {
+    "_id": "s1",
+    "subject": "Need invoice copy",
+    "from": "Priya Verma",
+    "priority": "normal",
+    "status": "open"
+   },
+   {
+    "_id": "s2",
+    "subject": "Update PDF Suite",
+    "from": "Rohit Jain",
+    "priority": "low",
+    "status": "resolved"
+   }
+  ],
+  "mail": [
+   {
+    "_id": "x0",
+    "direction": "received",
+    "from": "rahul@school.in",
+    "to": "ceo@khatu.in",
+    "subject": "Fee receipt request",
+    "body": "Hello,\n\nPlease share last month's fee receipt when you can.\n\nRegards",
+    "status": "received",
+    "read": false,
+    "createdAt": 1796044454227
+   },
+   {
+    "_id": "x1",
+    "direction": "received",
+    "from": "vendor@hosting.com",
+    "to": "ceo@khatu.in",
+    "subject": "Invoice #4471",
+    "body": "Hello,\n\nPlease share last month's fee receipt when you can.\n\nRegards",
+    "status": "received",
+    "read": false,
+    "createdAt": 1795983254227
+   },
+   {
+    "_id": "x2",
+    "direction": "sent",
+    "from": "ceo@khatu.in",
+    "to": "aarav@mail.com",
+    "subject": "Welcome to Khatu Universal",
+    "body": "Hello,\n\nPlease share last month's fee receipt when you can.\n\nRegards",
+    "status": "sent",
+    "read": true,
+    "createdAt": 1795947254227
+   },
+   {
+    "_id": "x3",
+    "direction": "received",
+    "from": "priya@mail.com",
+    "to": "ceo@khatu.in",
+    "subject": "Re: Student Portal login",
+    "body": "Hello,\n\nPlease share last month's fee receipt when you can.\n\nRegards",
+    "status": "received",
+    "read": true,
+    "createdAt": 1795875254227
+   },
+   {
+    "_id": "x4",
+    "direction": "sent",
+    "from": "ceo@khatu.in",
+    "to": "rohit@mail.com",
+    "subject": "PDF Suite update notice",
+    "body": "Hello,\n\nPlease share last month's fee receipt when you can.\n\nRegards",
+    "status": "sent",
+    "read": true,
+    "createdAt": 1795796054227
+   }
+  ],
+  "auto": [
+   {
+    "_id": "a0",
+    "audience": "all",
+    "subject": "Weekly update for {name}",
+    "every": "weekly",
+    "at": "09:00",
+    "active": true,
+    "nextRun": 1796228054227,
+    "lastRun": 1795623254227,
+    "lastCount": 5
+   }
+  ],
+  "official": {
+   "name": "Khatu Universal",
+   "email": ""
+  },
+  "casts": [
+   {
+    "createdAt": 1796051654227,
+    "type": "update",
+    "title": "Billing Pro 5.1.0 is out",
+    "by": "ceo@khatu.in"
+   }
+  ],
+  "codes": [],
+  "log": [
+   {
+    "id": "e17964636768096pt",
+    "t": 1796463676809,
+    "kind": "sw",
+    "text": "Software deleted: Khatu Play Store",
+    "by": "KHATUADMIN"
+   },
+   {
+    "id": "e1796316904968f98",
+    "t": 1796316904968,
+    "kind": "sw",
+    "text": "Software added: Khatu Play Store",
+    "by": "KHATUADMIN"
+   },
+   {
+    "id": "e179631686050488r",
+    "t": 1796316860504,
+    "kind": "sw",
+    "text": "Software deleted: Billing Pro",
+    "by": "KHATUADMIN"
+   },
+   {
+    "id": "e17963168603738w7",
+    "t": 1796316860373,
+    "kind": "sw",
+    "text": "Software deleted: PDF Suite",
+    "by": "KHATUADMIN"
+   },
+   {
+    "id": "e1796316860238jnh",
+    "t": 1796316860239,
+    "kind": "sw",
+    "text": "Software deleted: Khatu Play Store",
+    "by": "KHATUADMIN"
+   },
+   {
+    "id": "e1796316770146svk",
+    "t": 1796316770146,
+    "kind": "sw",
+    "text": "Software deleted: Student Portal",
+    "by": "KHATUADMIN"
+   },
+   {
+    "id": "e1796315342770e6m",
+    "t": 1796315342770,
+    "kind": "fin",
+    "text": "Finance entry edited",
+    "by": "KHATUADMIN"
+   },
+   {
+    "id": "e1796315317430346",
+    "t": 1796315317430,
+    "kind": "fin",
+    "text": "Finance entry edited",
+    "by": "KHATUADMIN"
+   },
+   {
+    "id": "e1796315291497cwk",
+    "t": 1796315291497,
+    "kind": "fin",
+    "text": "Income added: ₹650 · Student Portal fees",
+    "by": "KHATUADMIN"
+   },
+   {
+    "id": "e1796289476211epc",
+    "t": 1796289476211,
+    "kind": "fin",
+    "text": "Finance entry removed",
+    "by": "KHATUADMIN"
+   },
+   {
+    "id": "e17962894731270ob",
+    "t": 1796289473127,
+    "kind": "fin",
+    "text": "Finance entry removed",
+    "by": "KHATUADMIN"
+   },
+   {
+    "id": "e1796289460097spb",
+    "t": 1796289460098,
+    "kind": "fin",
+    "text": "Income added: ₹1,650 · Money receive",
+    "by": "KHATUADMIN"
+   },
+   {
+    "id": "e17962894374523bz",
+    "t": 1796289437452,
+    "kind": "fin",
+    "text": "Expense added: ₹450 · Power Bank by KTN ",
+    "by": "KHATUADMIN"
+   },
+   {
+    "id": "e1796289346325yy7",
+    "t": 1796289346326,
+    "kind": "sw",
+    "text": "Student Portal: enabled → disabled (permanent)",
+    "by": "KHATUADMIN"
+   }
+  ],
+  "sales": [],
+  "meta": {
+   "homeSeen": 1796491501927
+  }
+ }
+}

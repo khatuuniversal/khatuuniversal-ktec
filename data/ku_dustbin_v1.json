@@ -1,0 +1,91 @@
+[
+ {
+  "id": "bmxa1x0gjrcf",
+  "kind": "teamuser",
+  "label": "himanshuyadav",
+  "sub": "himanshuyadav@ku",
+  "data": {
+   "id": "himanshuyadav@ku",
+   "mail": "himanshuyadav@ku",
+   "name": "himanshuyadav",
+   "pw": "3f78dbbed581832b8d08919f72e842d4df2027fe6afdb06f2fbf0d4a3bf45561",
+   "perms": {},
+   "on": false,
+   "pending": true,
+   "t": 1796453143218,
+   "notified": true
+  },
+  "t": 1796453308819
+ },
+ {
+  "id": "bmxa1pi9tm5w",
+  "kind": "teamuser",
+  "label": "Himanshu",
+  "sub": "Himanshuedit123",
+  "data": {
+   "id": "Himanshuedit123",
+   "mail": "himanshuyadav@ku",
+   "name": "Himanshu",
+   "pw": "0eb90313a0841cf789b12fee22225fd2af7bd1be33c6ea2dab698a598dece6ce",
+   "pwShow": "Himanshu@123",
+   "perms": {
+    "p:Home": true,
+    "p:Software": true,
+    "edit": true,
+    "design": true
+   },
+   "on": true,
+   "t": 1796392439022,
+   "seen": 1796399650959,
+   "page": "Software"
+  },
+  "t": 1796452958657
+ },
+ {
+  "id": "bmx91it5bazn",
+  "kind": "teamuser",
+  "label": "Himanshu edit",
+  "sub": "Himanshuedit",
+  "data": {
+   "id": "Himanshuedit",
+   "mail": "himanshuyadav@ku",
+   "name": "Himanshu edit",
+   "pw": "0eb90313a0841cf789b12fee22225fd2af7bd1be33c6ea2dab698a598dece6ce",
+   "pwShow": "Himanshu@123",
+   "perms": {
+    "p:Home": true,
+    "p:Software": true,
+    "download": true,
+    "restore": true,
+    "purge": true,
+    "design": true
+   },
+   "on": true,
+   "t": 1796363090120,
+   "seen": 0,
+   "page": "Home"
+  },
+  "t": 1796392179983
+ },
+ {
+  "id": "bmx7sr2am0tb",
+  "kind": "key",
+  "label": "Mail AI · My company AI",
+  "sub": "KU-icgdzjpsiwg26/002lgfmaiitdf",
+  "data": {
+   "id": "amx7sqrga5sh",
+   "name": "Mail AI · My company AI",
+   "desc": "Mail-only key for My company AI",
+   "url": "",
+   "code": "KU-MAILAI|My company AI|1796316968308",
+   "key": "KU-icgdzjpsiwg26/002lgfmaiitdf",
+   "ok": true,
+   "t": 1796316968314,
+   "kind": "manual",
+   "type": "Tool",
+   "size": "",
+   "exp": 1827852968314
+  },
+  "t": 1796316982366
+ }
+]
